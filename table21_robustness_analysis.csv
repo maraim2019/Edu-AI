@@ -1,0 +1,16 @@
+perturbation_type,condition,acc_pct,f1_pct,t_statistic,p_value,significance
+Missing Interaction Logs (Random),10% masking,93.71,93.12,t(4)=2.87,0.046,*
+Missing Interaction Logs (Random),30% masking,92.04,91.38,t(4)=6.14,0.003,**
+Missing Interaction Logs (Block-wise),2 consecutive weeks,92.81,92.17,t(4)=4.42,0.012,*
+Missing Interaction Logs (Block-wise),4 consecutive weeks,91.23,90.58,t(4)=8.37,0.001,**
+Missing Assessment Scores,10% missing,93.54,92.94,t(4)=3.12,0.035,*
+Missing Assessment Scores,30% missing,91.87,91.24,t(4)=6.83,0.002,**
+Noisy Assessment Scores,sigma=0.05,93.94,93.41,t(4)=2.14,0.049,*
+Noisy Assessment Scores,sigma=0.10,93.12,92.57,t(4)=4.71,0.009,**
+Truncated Sequences,50% of full T,92.37,91.78,t(4)=5.28,0.006,**
+Class Imbalance,3:1 fail-to-pass,91.84,89.23,t(4)=7.94,0.001,**
+Incorrect Material Labels,5% label flip,93.87,93.31,t(4)=2.31,0.041,*
+Incorrect Material Labels,15% label flip,92.43,91.84,t(4)=5.67,0.005,**
+Combined: Missing Logs + Noisy Scores,10% masking + sigma=0.05,93.12,92.53,t(4)=4.91,0.008,**
+Combined: Missing Logs + Label Flip,10% masking + 5% flip,93.03,92.44,t(4)=5.08,0.007,**
+Baseline (no perturbation),,94.37,93.85,,,reference

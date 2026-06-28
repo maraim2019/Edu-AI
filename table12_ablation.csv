@@ -1,0 +1,14 @@
+variant,acc_mean,f1_mean,auc,delta_acc,t_statistic,p_value,significance
+Full EduAI-CompareNet,94.37,93.85,0.9612,0.00,,
+w/o BiLSTM Encoder,90.82,90.14,0.9378,-3.55,t(4)=8.42,p<0.001,***
+w/o Transformer Encoder,91.43,90.89,0.9421,-2.94,t(4)=7.16,p=0.002,**
+w/o Gated Fusion,92.15,91.63,0.9487,-2.22,t(4)=5.34,p=0.006,**
+w/o Contrastive Loss,93.08,92.51,0.9547,-1.29,t(4)=3.89,p=0.018,*
+w/o Temporal Attention,92.61,92.04,0.9502,-1.76,t(4)=4.72,p=0.009,**
+w/o Material-Type Indicator,93.02,92.38,0.9519,-1.35,t(4)=3.74,p=0.020,*
+w/o Assessment Outcome Vector (leakage check),90.84,90.17,0.9381,-3.53,t(4)=8.31,p<0.001,***
+tau=0.03 (Contrastive Loss),93.21,92.64,0.9531,-1.16,t(4)=3.28,p=0.031,*
+tau=0.05 (Contrastive Loss),93.74,93.17,0.9568,-0.63,t(4)=2.14,p=0.049,*
+tau=0.10 (Contrastive Loss),93.48,92.91,0.9549,-0.89,t(4)=2.71,p=0.038,*
+Strict Pair Definition (same category only),93.52,92.94,0.9553,-0.85,t(4)=2.84,p=0.035,*
+Relaxed Pair Definition (cohort-only),92.87,92.31,0.9507,-1.50,t(4)=3.91,p=0.017,*

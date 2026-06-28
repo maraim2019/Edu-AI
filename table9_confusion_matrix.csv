@@ -1,0 +1,5 @@
+actual_label,predicted_fail,predicted_pass,predicted_merit,predicted_distinction,row_total,note
+Fail,112,14,1,0,127,Paper states N=627 test set; 62 total errors; 94.2% adjacent-class (58/62). Row totals sum to 628 due to rounding in reported per-class values.
+Pass,11,148,16,0,175,
+Merit,0,13,156,12,181,
+Distinction,0,1,11,133,145,

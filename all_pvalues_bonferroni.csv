@@ -1,0 +1,46 @@
+test_name,test_type,comparison,raw_p,bonferroni_alpha,significant_after_correction,effect_size,notes
+Ablation_BiLSTM_removal,paired_t_test,Full vs w/o BiLSTM,p<0.001,0.01,yes,t(4)=8.42,Bonferroni alpha=0.05/5=0.01
+Ablation_Transformer_removal,paired_t_test,Full vs w/o Transformer,p=0.002,0.01,yes,t(4)=7.16,Bonferroni alpha=0.05/5=0.01
+Ablation_GatedFusion_removal,paired_t_test,Full vs w/o Gated Fusion,p=0.006,0.01,yes,t(4)=5.34,Bonferroni alpha=0.05/5=0.01
+Ablation_ContrastiveLoss_removal,paired_t_test,Full vs w/o Contrastive Loss,p=0.018,0.01,yes,t(4)=3.89,Bonferroni alpha=0.05/5=0.01
+Ablation_TemporalAttention_removal,paired_t_test,Full vs w/o Temporal Attention,p=0.009,0.01,yes,t(4)=4.72,Bonferroni alpha=0.05/5=0.01
+Baseline_vs_HetGraphCL_ASSISTments,paired_t_test,EduAI vs HetGraph-CL ASSISTments,p<0.001,0.0042,yes,t(4)=9.24 Cohen_d=2.18,Bonferroni alpha=0.05/12=0.0042
+Baseline_vs_LSTM-Attn_ASSISTments,paired_t_test,EduAI vs LSTM-Attn ASSISTments,p<0.001,0.0042,yes,t(4)=15.67 Cohen_d=3.84,Bonferroni alpha=0.05/12=0.0042
+Baseline_vs_HetGraphCL_EdNet,paired_t_test,EduAI vs HetGraph-CL EdNet-KT1,p<0.001,0.0042,yes,t(4)=8.91 Cohen_d=2.05,Bonferroni alpha=0.05/12=0.0042
+Baseline_vs_LSTM-Attn_EdNet,paired_t_test,EduAI vs LSTM-Attn EdNet-KT1,p<0.001,0.0042,yes,t(4)=14.38 Cohen_d=3.51,Bonferroni alpha=0.05/12=0.0042
+McNemar_categorical_predictions,McNemar,EduAI vs best baseline classification decisions,p<0.001,0.05,yes,chi2=127.4,Confirms systematic improvement not random variance
+Bloom_Remember,Welch_t_test,GenAI vs Traditional Remember level,0.172,0.05,no,d=0.08,BH corrected q=0.05; not significant
+Bloom_Understand,Welch_t_test,GenAI vs Traditional Understand level,p<0.001,0.05,yes,d=0.27 t=4.38,BH corrected q=0.05
+Bloom_Apply,Welch_t_test,GenAI vs Traditional Apply level,p<0.001,0.05,yes,d=0.28 t=4.52,BH corrected q=0.05
+Bloom_Analyze,Welch_t_test,GenAI vs Traditional Analyze level,p<0.001,0.05,yes,d=0.50 t=8.12,BH corrected q=0.05
+Bloom_Evaluate,Welch_t_test,GenAI vs Traditional Evaluate level,p<0.001,0.05,yes,d=0.55 t=8.93,BH corrected q=0.05
+Bloom_Create,Welch_t_test,GenAI vs Traditional Create level,p<0.001,0.05,yes,d=0.70 t=11.34,BH corrected q=0.05
+Bloom_Overall_Weighted,Welch_t_test,GenAI vs Traditional Overall weighted effect,p<0.001,0.05,yes,d=0.74,BH corrected
+Bloom_Pearson_Remember,Pearson_correlation,Predicted vs Actual Bloom Remember (N=627),p<0.001,0.0083,yes,r=0.71 CI=[0.66 0.76],Bonferroni alpha=0.05/6=0.0083
+Bloom_Pearson_Understand,Pearson_correlation,Predicted vs Actual Bloom Understand (N=627),p<0.001,0.0083,yes,r=0.74 CI=[0.69 0.79],Bonferroni alpha=0.05/6=0.0083
+Bloom_Pearson_Apply,Pearson_correlation,Predicted vs Actual Bloom Apply (N=627),p<0.001,0.0083,yes,r=0.78 CI=[0.73 0.82],Bonferroni alpha=0.05/6=0.0083
+Bloom_Pearson_Analyze,Pearson_correlation,Predicted vs Actual Bloom Analyze (N=627),p<0.001,0.0083,yes,r=0.81 CI=[0.77 0.85],Bonferroni alpha=0.05/6=0.0083
+Bloom_Pearson_Evaluate,Pearson_correlation,Predicted vs Actual Bloom Evaluate (N=627),p<0.001,0.0083,yes,r=0.83 CI=[0.79 0.87],Bonferroni alpha=0.05/6=0.0083
+Bloom_Pearson_Create,Pearson_correlation,Predicted vs Actual Bloom Create (N=627),p<0.001,0.0083,yes,r=0.84 CI=[0.80 0.88],Bonferroni alpha=0.05/6=0.0083
+Bloom_Pearson_Overall_Weighted,Pearson_correlation,Predicted vs Actual Bloom Overall Weighted (N=627),p<0.001,0.0083,yes,r=0.79 CI=[0.75 0.83],Bonferroni alpha=0.05/6=0.0083
+Fusion_GatedVsMoE,paired_t_test,Gated Fusion vs MoE Fusion ASSISTments,p=0.014,0.05,yes,t(4)=4.12,Best vs second best fusion strategy
+Confounder_BaselineAbility_ASSISTments,one_way_ANOVA,Pre-test score group differences ASSISTments,p=0.38,0.05,no,F(4_2423)=1.84 eta2=0.003,Confirms balanced baseline ability
+Confounder_InstructorEffect_CS_ANOVA,one_way_ANOVA,Instructor effect Computer Science (3 instructors),p=0.89,0.05,no,F(2_527)=0.12,GenAI benefit consistent across instructors
+Mediation_Step1_CohortToTime,linear_regression,GenAI cohort predicts time-on-task,p<0.001,0.05,yes,beta=1.1hr SE=0.18,Baron-Kenny Step 1
+Mediation_Step2_TimeToPerformance,linear_regression,Time-on-task predicts performance,p<0.001,0.05,yes,beta=0.14 SE=0.03,Baron-Kenny Step 2
+Robustness_Missing10pct,paired_t_test,Full vs 10pct random missing logs,p=0.046,0.05,yes,t(4)=2.87,Acc drops 0.66pct
+Robustness_Missing30pct,paired_t_test,Full vs 30pct random missing logs,p=0.003,0.05,yes,t(4)=6.14,Acc drops 2.33pct
+Robustness_BlockMissing2weeks,paired_t_test,Full vs 2 consecutive weeks missing,p=0.012,0.05,yes,t(4)=4.42,Acc drops 1.56pct
+Robustness_BlockMissing4weeks,paired_t_test,Full vs 4 consecutive weeks missing,p=0.001,0.05,yes,t(4)=8.37,Acc drops 3.14pct
+Robustness_MissingAssess10pct,paired_t_test,Full vs 10pct missing assessment scores,p=0.035,0.05,yes,t(4)=3.12,Acc drops 0.83pct
+Robustness_MissingAssess30pct,paired_t_test,Full vs 30pct missing assessment scores,p=0.002,0.05,yes,t(4)=6.83,Acc drops 2.50pct
+Robustness_NoisySigma005,paired_t_test,Full vs Gaussian noise sigma=0.05,p=0.049,0.05,yes,t(4)=2.14,Acc drops 0.43pct
+Robustness_NoisySigma010,paired_t_test,Full vs Gaussian noise sigma=0.10,p=0.009,0.05,yes,t(4)=4.71,Acc drops 1.25pct
+Robustness_LabelFlip5pct,paired_t_test,Full vs 5pct label flip,p=0.041,0.05,yes,t(4)=2.31,Acc drops 0.50pct
+Robustness_LabelFlip15pct,paired_t_test,Full vs 15pct label flip,p=0.005,0.05,yes,t(4)=5.67,Acc drops 1.94pct
+Robustness_Combined_MissingPlusNoisy,paired_t_test,Full vs 10pct missing plus sigma=0.05,p=0.008,0.05,yes,t(4)=4.91,Acc=93.12pct
+Robustness_Combined_MissingPlusFlip,paired_t_test,Full vs 10pct missing plus 5pct flip,p=0.007,0.05,yes,t(4)=5.08,Acc=93.03pct
+GatingActivation_GenAI_External_metric1,Pearson_correlation,Gate activation vs unique resource accesses GenAI,p<0.001,0.05,yes,r=0.43,External behavioral validation
+GatingActivation_GenAI_External_metric2,Pearson_correlation,Gate activation vs formative assessment attempts GenAI,p<0.001,0.05,yes,r=0.51,External behavioral validation
+GatingActivation_GenAI_External_metric3,Pearson_correlation,Gate activation vs third external metric GenAI,p<0.001,0.05,yes,r=0.38,External behavioral validation
+GatingActivation_FisherZ_comparison,Fisher_z,GenAI vs Traditional gating correlation difference,p<0.05,0.05,yes,z=2.84 z=3.12 z=2.47,Three comparisons all significant

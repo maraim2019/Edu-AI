@@ -1,0 +1,8 @@
+parameter,tested_range_low,tested_range_high,proposed_value,acc_range_min_pct,acc_range_max_pct,max_swing_pct
+Dwell Time Mean (min),7.4,9.4,8.4,93.71,94.52,0.81
+Navigation Entropy,0.63,0.83,0.73,93.94,94.41,0.47
+Log-Normal mu (assessment attempts),0.07,0.17,0.12,93.88,94.45,0.57
+Log-Normal sigma (assessment attempts),0.04,0.08,0.06,93.84,94.43,0.59
+Cohort Split Ratio (GenAI/Traditional),0.45/0.55,0.55/0.45,0.50/0.50,93.81,94.37,0.56
+factorial_interaction,low_dwell_low_sigma,low_dwell_high_sigma,high_dwell_low_sigma,high_dwell_high_sigma,interaction_effect_pct,
+Dwell Time x Sigma,93.64,93.71,94.47,94.52,0.04,negligible

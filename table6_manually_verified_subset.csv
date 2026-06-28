@@ -1,0 +1,5 @@
+dataset,subset,N,acc_pct,f1_pct,auc,delta_vs_full_pct
+ASSISTments2015,Full set,4163,94.37,93.85,0.9612,0.0
+ASSISTments2015,Manually verified only,2640,93.84,93.28,0.9581,-0.53
+EdNet-KT1,Full set,5892,93.14,92.65,0.9538,0.0
+EdNet-KT1,Manually verified only,1200,92.67,92.01,0.9504,-0.47

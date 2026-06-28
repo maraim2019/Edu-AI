@@ -1,0 +1,8 @@
+augmentation_strategy,cohort_agreement_kappa,assistments_acc_pct,notes
+StudyChat Distribution Transfer (Proposed),0.68,94.37,Proposed strategy
+Gaussian Feature Perturbation,0.51,92.84,Alternative strategy
+Fixed Dwell Time Uplift,0.43,91.62,Simplest baseline strategy
+augmentation_intensity,dwell_time_gap_min,kappa,assistments_acc_pct,notes
+Low,0.5,0.54,91.93,Excluded from main experiments
+Medium (Proposed),2.3,0.68,94.37,Proposed setting
+High,4.1,0.71,96.48,Inflated excluded from main experiments

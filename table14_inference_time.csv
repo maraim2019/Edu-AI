@@ -1,0 +1,7 @@
+hardware,batch_size,time_per_batch_ms,throughput_samples_per_sec
+A100 GPU,1,3.2,312
+A100 GPU,16,35.4,452
+A100 GPU,32,53.6,597
+A100 GPU,128,135.2,947
+CPU (64-core AMD EPYC 7763),1,8.7,115
+CPU (64-core AMD EPYC 7763),32,189.7,169

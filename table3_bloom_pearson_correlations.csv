@@ -1,0 +1,8 @@
+bloom_level,pearson_r,ci_lower,ci_upper,p_value_bonferroni
+Remember,0.71,0.66,0.76,p<0.001
+Understand,0.74,0.69,0.79,p<0.001
+Apply,0.78,0.73,0.82,p<0.001
+Analyze,0.81,0.77,0.85,p<0.001
+Evaluate,0.83,0.79,0.87,p<0.001
+Create,0.84,0.80,0.88,p<0.001
+Overall (Weighted Mean),0.79,0.75,0.83,p<0.001

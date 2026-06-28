@@ -1,0 +1,14 @@
+rank,feature_subspace,feature,mean_shap_value
+1,Behavioral,Clickstream frequency (per session),0.31
+2,Behavioral,Dwell time (mean minutes per session),0.28
+3,Assessment,Formative application-level score,0.24
+4,Assessment,Formative analysis-level score,0.19
+5,Behavioral,Navigation entropy,0.17
+6,Assessment,Formative evaluation-level score,0.14
+7,Behavioral,Assessment attempt count,0.13
+8,Assessment,Formative understanding-level score,0.11
+9,Material,Material type indicator (e_ck),0.09
+10,Behavioral,Navigation pattern diversity,0.08
+11,Assessment,Formative recall-level score,0.07
+12,Enrollment,Course enrollment vector (d_i),0.05
+13,Assessment,Formative creation-level score,0.04

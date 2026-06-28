@@ -1,0 +1,14 @@
+subgroup_dimension,subgroup,acc_pct,f1_pct
+Discipline,Computer Science,94.83,94.21
+Discipline,Business Administration,94.21,93.58
+Discipline,Psychology,93.47,92.84
+Discipline,Biology,93.12,92.47
+Discipline,English Literature,92.74,92.08
+Performance Level,Distinction,96.12,95.74
+Performance Level,Merit,94.87,94.31
+Performance Level,Pass,93.41,92.84
+Performance Level,Fail,91.23,89.47
+Engagement Level,High,95.71,95.12
+Engagement Level,Medium-High,94.52,93.94
+Engagement Level,Medium-Low,93.18,92.57
+Engagement Level,Low,91.34,90.72

@@ -1,0 +1,7 @@
+fusion_strategy,acc_pct,f1_pct,auc,notes
+Simple Concatenation,92.15,91.63,0.9487,Baseline fusion
+Element-wise Addition,91.83,91.28,0.9452,Worse than concatenation
+Fixed Equal Weighting (0.5/0.5),92.47,91.94,0.9511,Fixed weights
+Attention-based Fusion,93.04,92.48,0.9552,Learned attention weights
+Mixture-of-Experts (2 experts),93.47,92.91,0.9571,Best alternative to proposed
+Proposed Gated Fusion,94.37,93.85,0.9612,t(4)=4.12 p=0.014 vs MoE
